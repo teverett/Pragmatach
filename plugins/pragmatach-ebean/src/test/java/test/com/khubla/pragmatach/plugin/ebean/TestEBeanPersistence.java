@@ -32,7 +32,7 @@ public class TestEBeanPersistence extends AbstractPersistenceTest {
        */
       final HashmapConfigurationImpl h2Configuration = new HashmapConfigurationImpl();
       h2Configuration.setParameter("ebean.driver", "org.h2.Driver");
-      h2Configuration.setParameter("ebean.url", "jdbc:h2:mem:h2testdb");
+      h2Configuration.setParameter("ebean.url", "jdbc:h2:mem:h2testdb;MODE=Oracle");
       h2Configuration.setParameter("ebean.username", "sa");
       h2Configuration.setParameter("ebean.password", "");
       h2Configuration.setParameter("ebean.autocreate", "true");

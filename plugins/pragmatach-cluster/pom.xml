@@ -20,12 +20,12 @@
 		<dependency>
 			<groupId>org.json</groupId>
 			<artifactId>json</artifactId>
-			<version>20230227</version>
+			<version>20260814</version>
 		</dependency>
 		<dependency>
 			<groupId>org.jgroups</groupId>
 			<artifactId>jgroups</artifactId>
-			<version>5.2.11.Final</version>
+			<version>5.5.8.Final</version>
 		</dependency>
 		<dependency>
 			<groupId>javassist</groupId>

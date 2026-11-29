@@ -10,7 +10,7 @@
 		<relativePath>../pom.xml</relativePath>
 	</parent>
 	<properties>
-		<antlr.version>4.11.1</antlr.version>
+		<antlr.version>4.13.2</antlr.version>
 	</properties>
 	<dependencies>
 		<dependency>
@@ -30,12 +30,12 @@
 		<dependency>
 			<groupId>commons-beanutils</groupId>
 			<artifactId>commons-beanutils</artifactId>
-			<version>1.9.4</version>
+			<version>1.11.0</version>
 		</dependency>
 		<dependency>
 			<groupId>commons-fileupload</groupId>
 			<artifactId>commons-fileupload</artifactId>
-			<version>1.5</version>
+			<version>1.6.0</version>
 		</dependency>
 		<dependency>
 			<groupId>org.antlr</groupId>
@@ -47,7 +47,7 @@
 		<dependency>
 			<groupId>commons-codec</groupId>
 			<artifactId>commons-codec</artifactId>
-			<version>1.15</version>
+			<version>1.23.0</version>
 		</dependency>
 		<dependency>
 			<groupId>ch.qos.logback</groupId>
@@ -62,7 +62,7 @@
 		<dependency>
 			<groupId>org.javassist</groupId>
 			<artifactId>javassist</artifactId>
-			<version>3.29.2-GA</version>
+			<version>3.33.0-GA</version>
 		</dependency>
 	</dependencies>
 	<build>
@@ -79,10 +79,6 @@
 						</goals>
 					</execution>
 				</executions>
-				<configuration>
-					<grammars>RouteSpecification.g4</grammars>
-					<outputDirectory>src/main/java</outputDirectory>
-				</configuration>
 			</plugin>
 		</plugins>
 	</build>
