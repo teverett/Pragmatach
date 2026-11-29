@@ -15,3 +15,4 @@
 /pragmatach-framework/src/main/java/com/khubla/pragmatach/framework/uri/antlr4/RouteSpecificationLexer.java
 /pragmatach-framework/src/main/java/com/khubla/pragmatach/framework/uri/antlr4/RouteSpecificationListener.java
 /pragmatach-framework/src/main/java/com/khubla/pragmatach/framework/uri/antlr4/RouteSpecificationParser.java
+/.idea
